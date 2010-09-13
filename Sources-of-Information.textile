@@ -1,0 +1,70 @@
+Rat Genes
+ftp://rgd.mcw.edu/pub/data_release/GENES_RAT
+	
+Rat Genes Position from GFF
+There is no updated remote data for this source yet.  Data used was a one time acquisition from RGD. 
+
+PharmGKB
+There is no updated remote data for this source yet.  Data used was a one-off load, needs work to automated process and resolve outstanding data integration problems.
+
+Rat QTLs
+ftp://rgd.mcw.edu/pub/data_release/QTLS_RAT
+
+Rat Chromosomes FASTA files
+No data download for this yet.  Although I am not sure how often the underlying sequence data changes.  This is mainly loaded to calculated genomic sequence data, however due to data size limitations this feature is not yet available in RatMine.
+	
+Rat KEGG Pathyway
+ftp://ftp.genome.jp/pub/kegg/pathway/map_title.tab
+ftp://ftp.genome.jp/pub/kegg/pathway/organisms/rno/rno_gene_map.tab
+
+Rat BioGrid
+There is no updated remote data for this source yet. Source not yet available.
+	
+Rat DbSNP
+ftp://ftp.ncbi.nih.gov/snp/organisms/rat_10116/XML/*.xml
+
+Rat UniProt
+http://www.uniprot.org/uniprot/?query=taxonomy%3a10116&force=yes&format=xml
+	
+Gene Ontology (GO)
+http://www.geneontology.org/ontology/obo_format_1_2/gene_ontology.1_2.obo
+	
+Rat GO Annotation
+http://cvsweb.geneontology.org/cgi-bin/cvsweb.cgi/go/gene-associations/gene_association.rgd.gz?rev=HEAD
+	
+Mammalian Phenotype Ontology
+ftp://ftp.informatics.jax.org/pub/reports/MPheno_OBO.ontology
+
+Rat MP Annotation
+ftp://rgd.mcw.edu/pub/data_release/annotated_rgd_objects_by_ontology/rattus_genes_mp
+
+Pathway Onotology
+ftp://ftp.rgd.mcw.edu/pub/data_release/pathway.obo
+
+Rat Pathway Annotation
+ftp://rgd.mcw.edu/pub/data_release/annotated_rgd_objects_by_ontology/rattus_genes_pw
+
+Rat Disease Ontology
+No remote file for this source yet
+	
+Rat DO Annotation
+ftp://rgd.mcw.edu/pub/data_release/annotated_rgd_objects_by_ontology/rattus_genes_do
+
+Rat Strain Ontology
+http://rest.bioontology.org/bioportal/ontologies/download/42515
+
+Rat Strain Data
+ftp://rgd.mcw.edu/pub/data_release/STRAINS
+
+Rat Genotypes
+There is no updated remote data for this source yet, was taken from SNPloyter
+
+Rat SSLP
+There is no updated remote data for this source yet, RGD FTP file lacks positional information
+
+Rat SSLP Alleles
+ftp://rgd.mcw.edu/pub/data_release/SSLPS_ALLELES
+
+AffyMetrix Probe Sets
+http://www.affymetrix.com/analysis/downloads/data/RAE230A.probe_tab.zip
+Currently only the RAE230A array is loaded.
