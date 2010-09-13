@@ -6,22 +6,24 @@ There is no updated remote data for this source yet.  Data used was a one time a
 
 PharmGKB
 There is no updated remote data for this source yet.  Data used was a one-off load, needs work to automated process and resolve outstanding data integration problems.
+Started with the PharmGKB Genes file
+http://www.pharmgkb.org/resources/downloads_and_web_services.jsp
+And integrated that file using the RGD Human -> Rat Orthologue file
+ftp://rgd.mcw.edu/pub/data_release/RGD_ORTHOLOGS
 
 Rat QTLs
 ftp://rgd.mcw.edu/pub/data_release/QTLS_RAT
 
 Rat Chromosomes FASTA files
 No data download for this yet.  Although I am not sure how often the underlying sequence data changes.  This is mainly loaded to calculated genomic sequence data, however due to data size limitations this feature is not yet available in RatMine.
+http://hgdownload.cse.ucsc.edu/goldenPath/rn4/bigZips/
 	
 Rat KEGG Pathyway
 ftp://ftp.genome.jp/pub/kegg/pathway/map_title.tab
 ftp://ftp.genome.jp/pub/kegg/pathway/organisms/rno/rno_gene_map.tab
-
-Rat BioGrid
-There is no updated remote data for this source yet. Source not yet available.
 	
 Rat DbSNP
-ftp://ftp.ncbi.nih.gov/snp/organisms/rat_10116/XML/*.xml
+ftp://ftp.ncbi.nih.gov/snp/organisms/rat_10116/XML/
 
 Rat UniProt
 http://www.uniprot.org/uniprot/?query=taxonomy%3a10116&force=yes&format=xml
@@ -57,10 +59,11 @@ Rat Strain Data
 ftp://rgd.mcw.edu/pub/data_release/STRAINS
 
 Rat Genotypes
-There is no updated remote data for this source yet, was taken from SNPloyter
+Data was taken from SNPlotyper
+http://snplotyper.mcw.edu/
 
 Rat SSLP
-There is no updated remote data for this source yet, RGD FTP file lacks positional information
+There is no remote data for this source yet, RGD FTP file lacks positional information
 
 Rat SSLP Alleles
 ftp://rgd.mcw.edu/pub/data_release/SSLPS_ALLELES
