@@ -71,3 +71,4 @@ ftp://rgd.mcw.edu/pub/data_release/SSLPS_ALLELES
 AffyMetrix Probe Sets
 http://www.affymetrix.com/analysis/downloads/data/RAE230A.probe_tab.zip
 Currently only the RAE230A array is loaded.
+AffyMetrix downloads require authentication, a an accont is free
