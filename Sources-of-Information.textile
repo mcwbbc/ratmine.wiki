@@ -72,3 +72,22 @@ AffyMetrix Probe Sets
 http://www.affymetrix.com/analysis/downloads/data/RAE230A.probe_tab.zip
 Currently only the RAE230A array is loaded.
 AffyMetrix downloads require authentication, a an accont is free
+
+BioGrid
+http://thebiogrid.org/downloads/archives/Release%20Archive/BIOGRID-3.1.75/BIOGRID-ORGANISM-3.1.75.psi25.zip
+Download is an archive of multiple organisms, RatMine only uses the Rattus norvegicus file
+Archive should be downloaded rat file extracted and added to data source files, all other organism files can be discarded
+
+Intact
+ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-01.xml
+ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-01_negative.xml
+ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-02.xml
+ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-02_negative.xml
+ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-03.xml
+ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-04.xml
+
+eQTL
+The eQTL dataset was produced from the supplementary data from the following publication:
+_Integrated transcriptional profiling and linkage analysis for identification of genes underlying disease_
+http://www.nature.com/ng/journal/v37/n3/abs/ng1522.html
+
