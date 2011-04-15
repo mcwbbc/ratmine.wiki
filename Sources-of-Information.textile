@@ -78,7 +78,7 @@ http://thebiogrid.org/downloads/archives/Release%20Archive/BIOGRID-3.1.75/BIOGRI
 Download is an archive of multiple organisms, RatMine only uses the Rattus norvegicus file
 Archive should be downloaded rat file extracted and added to data source files, all other organism files can be discarded
 
-Intact
+IntAct
 ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-01.xml
 ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-01_negative.xml
 ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-02.xml
