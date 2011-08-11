@@ -1,5 +1,5 @@
 Rat Genes
-ftp://rgd.mcw.edu/pub/data_release/GENES_RAT
+ftp://rgd.mcw.edu/pub/data_release/GENES_RAT.txt
 	
 Rat Genes Position from GFF
 There is no updated remote data for this source yet.  Data used was a one time acquisition from RGD. 
@@ -12,17 +12,18 @@ And integrated that file using the RGD Human -> Rat Orthologue file
 ftp://rgd.mcw.edu/pub/data_release/RGD_ORTHOLOGS
 
 Rat QTLs
-ftp://rgd.mcw.edu/pub/data_release/QTLS_RAT
+ftp://rgd.mcw.edu/pub/data_release/QTLS_RAT.txt
 
 Rat Chromosomes FASTA files
-No data download for this yet.  Although I am not sure how often the underlying sequence data changes.  This is mainly loaded to calculated genomic sequence data, however due to data size limitations this feature is not yet available in RatMine.
+No data download for this yet.  Although I am not sure how often the underlying sequence data changes.  This is mainly loaded to calculated genomic sequence data.
 http://hgdownload.cse.ucsc.edu/goldenPath/rn4/bigZips/
 	
 Rat KEGG Pathyway
+The source files for this data are no longer publicly available due to a change in how KEGG licenses its data files.
 ftp://ftp.genome.jp/pub/kegg/pathway/map_title.tab
 ftp://ftp.genome.jp/pub/kegg/pathway/organisms/rno/rno_gene_map.tab
 	
-Rat DbSNP
+Rat dbSNP
 ftp://ftp.ncbi.nih.gov/snp/organisms/rat_10116/XML/
 
 Rat UniProt
