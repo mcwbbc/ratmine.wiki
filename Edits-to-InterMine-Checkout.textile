@@ -1,0 +1,48 @@
+Before building RatMine there is some customization of the stock InterMine checkout needed.  Most of these editions are to source configuration files to ensure that data is integrated correctly.
+
+*Uniprot* 
+Both the Uniprot configuration and keys files need to edits.
+
+MINE/bio/sources/uniprot/main/resources/uniprot_config.properies
+<pre><code>10116.primaryIdentifier = RGD</code></pre>
+
+MINE/bio/sources/uniprot/resources/uniprot_keys.properties
+<pre><code>Protein.key_primaryaccession = primaryAccession</code></pre>
+
+*KEGG Pathway*
+Both the KEGG Pathway configuration and keys files need edits.  KEGG Pathway uses the obsolete key style definitions, they can be updated to the current style, but it not needed.
+
+MINE/bio/sources/kegg-pathway/main/resources/kegg_config.properies
+<pre><code># rat
+rno.taxonId = 10116
+rno.identifier = ncbiGeneNumber</code></pre>
+
+MINE/bio/sources/kegg-pathway/resources/uniprot_keys.properties
+<pre><code>Gene=key_primaryidentifier, key_secondaryidentifier, key_ncbigenenumber</code></pre>
+
+*FASTA*
+The FASTA source is missing a keys file for RatMine. Created the properties files and add the key definition to it.
+
+MINE/bio/sources/fasta/resources/rat-chromosome-fasta_keys.properties
+<pre><code>Chromosome.key_primaryidentifier=primaryIdentifier</code></pre>
+
+*BIOGRID*
+The BioGrid sources configuration file need to be set to use RGD identifiers
+
+MINE/bio/sources/biogrid/main/resources/biogrid_config.properties
+<pre><code># rat
+10116.xref.primaryIdentifier = rgd</code></pre>
+
+*PSI IntAct*
+The PSI sources configuration file need to be set to use RGD identifiers
+
+MINE/bio/sources/psi/main/resources/psi-intact_config.properties
+<pre><code># Rattus norvegicus
+10116.identifier = primaryIdentifier
+10116.datasource = rgd</code></pre>
+
+*GFF3*
+RatMine has its own GFF3 parser, however to get RatMine to load duplicate IDs the parent class needs one line commented out. Add the following line to approximately line #125 of InterMine's GFF3Converter.java file.
+
+MINE/bio/core/main/src/org/intermine/bio/dataconversion/GFF3Converter.java
+<pre><code>duplicates = false;</code></pre>
