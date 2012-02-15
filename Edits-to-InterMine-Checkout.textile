@@ -41,6 +41,8 @@ MINE/bio/sources/psi/main/resources/psi-intact_config.properties
 10116.identifier = primaryIdentifier
 10116.datasource = rgd</code></pre>
 
+You will also need to copy the psi-intact_keys.properties file to psi_keys.properties, or set the name of the source in your ratmine properties file to psi-intact.  
+
 *GFF3*
 RatMine has its own GFF3 parser, however to get RatMine to load duplicate IDs the parent class needs one line commented out. Add the following line to approximately line #125 of InterMine's GFF3Converter.java file.
 
