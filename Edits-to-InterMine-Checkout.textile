@@ -17,8 +17,8 @@ MINE/bio/sources/kegg-pathway/main/resources/kegg_config.properies
 rno.taxonId = 10116
 rno.identifier = ncbiGeneNumber</code></pre>
 
-MINE/bio/sources/kegg-pathway/resources/uniprot_keys.properties
-<pre><code>Gene=key_primaryidentifier, key_secondaryidentifier, key_ncbigenenumber</code></pre>
+MINE/bio/sources/kegg-pathway/resources/kegg-pathway_keys.properties
+<pre><code>Gene.key_ncbigenenumber=ncbiGeneNumber</code></pre>
 
 *FASTA*
 The FASTA source is missing a keys file for RatMine. Created the properties files and add the key definition to it.
