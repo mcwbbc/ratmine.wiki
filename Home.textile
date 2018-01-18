@@ -1,3 +1,2 @@
-"Sources of Data":https://github.com/mcwbbc/ratmine/wiki/Sources-of-Information
 "Edits to Intermine Checkout":https://github.com/mcwbbc/ratmine/wiki/Edits-to-InterMine-Checkout
 "Sources of Information":https://github.com/mcwbbc/ratmine/wiki/Sources-of-Information
