@@ -1,94 +1,18 @@
-Rat Genes
-ftp://rgd.mcw.edu/pub/data_release/GENES_RAT.txt
-	
-Rat Genes Position from GFF
-There is no updated remote data for this source yet.  Data used was a one time acquisition from RGD. 
+All data is fetched from various servers, mostly RGD's FTP site. The data can be downloaded by running the download script in the scripts directory.
 
-PharmGKB
-There is no updated remote data for this source yet.  Data used was a one-off load, needs work to automated process and resolve outstanding data integration problems.
-Started with the PharmGKB Genes file
-http://www.pharmgkb.org/resources/downloads_and_web_services.jsp
-And integrated that file using the RGD Human -> Rat Orthologue file
-ftp://rgd.mcw.edu/pub/data_release/RGD_ORTHOLOGS
+<pre><code>$ ./download_data.sh all
+</code></pre>
 
-Rat QTLs
-ftp://rgd.mcw.edu/pub/data_release/QTLS_RAT.txt
+Once the data has been downloaded, RatMine can be rebuilt using the build script provided by InterMine. First take down the webapp if it is running. Then run project_build from the ratmine directory. Finally release the webapp. 
 
-Rat Chromosomes FASTA files
-No data download for this yet.  Although I am not sure how often the underlying sequence data changes.  This is mainly loaded to calculated genomic sequence data.
-http://hgdownload.cse.ucsc.edu/goldenPath/rn4/bigZips/
-	
-Rat KEGG Pathyway
-The source files for this data are no longer publicly available due to a change in how KEGG licenses its data files.
-ftp://ftp.genome.jp/pub/kegg/pathway/map_title.tab
-ftp://ftp.genome.jp/pub/kegg/pathway/organisms/rno/rno_gene_map.tab
-	
-Rat dbSNP
-ftp://ftp.ncbi.nih.gov/snp/organisms/rat_10116/XML/
+<pre><code># in ratmine/webapp
+$ ant remove-webapp
 
-Rat UniProt
-http://www.uniprot.org/uniprot/?query=taxonomy%3a10116&force=yes&format=xml
-	
-Gene Ontology (GO)
-http://www.geneontology.org/ontology/obo_format_1_2/gene_ontology.1_2.obo
-	
-Rat GO Annotation
-http://cvsweb.geneontology.org/cgi-bin/cvsweb.cgi/go/gene-associations/gene_association.rgd.gz?rev=HEAD
-	
-Mammalian Phenotype Ontology
-ftp://ftp.informatics.jax.org/pub/reports/MPheno_OBO.ontology
+# from ratmine
+$ ../bio/scripts/project_build -b -v localhost ~/ratmine-dump
 
-Rat MP Annotation
-ftp://rgd.mcw.edu/pub/data_release/annotated_rgd_objects_by_ontology/rattus_genes_mp
+#back in ratmine/webapp
+$ ant default remove-webapp release-webapp
+</code></pre>
 
-Pathway Onotology
-ftp://ftp.rgd.mcw.edu/pub/data_release/pathway.obo
-
-Rat Pathway Annotation
-ftp://rgd.mcw.edu/pub/data_release/annotated_rgd_objects_by_ontology/rattus_genes_pw
-
-Rat Disease Ontology
-No remote file for this source yet
-	
-Rat DO Annotation
-ftp://rgd.mcw.edu/pub/data_release/annotated_rgd_objects_by_ontology/rattus_genes_do
-
-Rat Strain Ontology
-http://rest.bioontology.org/bioportal/ontologies/download/42515
-
-Rat Strain Data
-ftp://rgd.mcw.edu/pub/data_release/STRAINS
-
-Rat Genotypes
-Data was taken from SNPlotyper
-http://snplotyper.mcw.edu/
-
-Rat SSLP
-There is no remote data for this source yet, RGD FTP file lacks positional information
-
-Rat SSLP Alleles
-ftp://rgd.mcw.edu/pub/data_release/SSLPS_ALLELES
-
-AffyMetrix Probe Sets
-http://www.affymetrix.com/analysis/downloads/data/RAE230A.probe_tab.zip
-Currently only the RAE230A array is loaded.
-AffyMetrix downloads require authentication, a an accont is free
-
-BioGrid
-http://thebiogrid.org/downloads/archives/Release%20Archive/BIOGRID-3.1.75/BIOGRID-ORGANISM-3.1.75.psi25.zip
-Download is an archive of multiple organisms, RatMine only uses the Rattus norvegicus file
-Archive should be downloaded rat file extracted and added to data source files, all other organism files can be discarded
-
-IntAct
-ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-01.xml
-ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-01_negative.xml
-ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-02.xml
-ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-02_negative.xml
-ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-03.xml
-ftp://ftp.ebi.ac.uk/pub/databases/intact/current/psi25/species/rat_small-04.xml
-
-eQTL
-The eQTL dataset was produced from the supplementary data from the following publication:
-_Integrated transcriptional profiling and linkage analysis for identification of genes underlying disease_
-http://www.nature.com/ng/journal/v37/n3/abs/ng1522.html
-
+Users may be prompted to update any lists or templates that they have saved, depending on changes to the data. But it is no longer required to manually backup and update the userprofile-database between builds.
